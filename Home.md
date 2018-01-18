@@ -1,0 +1,4 @@
+Welcome to the rooms-of-lern wiki!
+
+Description:
+I will be programming an educational platform using C++ and/or Python that will allow children ages 3-13 to test and build critical thinking, analytical, and problem-solving skills.  I will accomplish this by programming several virtual “rooms”, each containing locked doors that must be opened by solving a problem of increasing difficulty to proceed.  There will be separate rooms for various skills, including math, science, art, language, programming, and social skills.  I was attracted by the idea of an educational game because video games (including educational ones) were an important part of my life growing up, and I am disappointed that there are very few games that both challenge children in a way that helps them learn, yet are also fun to play and make the kids want to play them.  The tentative name for this project is “The Rooms of L’Ern” (the rooms of learn).
